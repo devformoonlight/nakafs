@@ -6,7 +6,7 @@
 MODNAME := nakafs
 
 obj-m += ${MODNAME}.o
-${MODNAME}-objs := file.o inode.o
+${MODNAME}-objs := file.o inode.o task.o
 
 KERNELRELEASE	?= $(shell uname -r)
 KDIR	?= /lib/modules/${KERNELRELEASE}/build
